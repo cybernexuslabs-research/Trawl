@@ -1,0 +1,44 @@
+{
+  "feeds": [
+    "https://www.bleepingcomputer.com/feed/",
+    "https://feeds.feedburner.com/TheHackersNews",
+    "https://www.darkreading.com/rss.xml",
+    "https://www.securityweek.com/feed/",
+    "https://www.cybersecuritydive.com/feeds/news/",
+    "https://krebsonsecurity.com/feed/",
+    "https://isc.sans.edu/rssfeed_full.xml",
+    "https://securelist.com/feed/",
+    "https://www.zerodayinitiative.com/rss/published/",
+    "https://www.zerodayinitiative.com/blog/?format=rss",
+    "https://googleprojectzero.blogspot.com/feeds/posts/default",
+    "https://www.exploit-db.com/rss.xml",
+    "https://www.microsoft.com/en-us/security/blog/feed/",
+    "https://unit42.paloaltonetworks.com/feed/",
+    "https://www.mandiant.com/resources/blog/rss.xml",
+    "https://www.crowdstrike.com/blog/feed/",
+    "https://www.sentinelone.com/blog/rss/",
+    "https://blog.malwarebytes.com/feed/",
+    "https://research.checkpoint.com/feed/",
+    "https://www.elastic.co/security-labs/rss/feed.xml",
+    "https://portswigger.net/research/rss",
+    "https://blog.rapid7.com/rss/",
+    "https://www.bankinfosecurity.com/rss-feeds",
+    "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
+    "https://databreaches.net/feed/",
+    "https://bishopfox.com/blog/rss.xml"
+],
+  "timeout": 30,
+  "workers": 10,
+  "retries": 1,
+  "slack": {
+    "webhook_url": "https://hooks.slack.com/services/YOUR/WEBHOOK/URL"
+  },
+  "email": {
+    "smtp_host": "smtp_server",
+    "smtp_port": smtp_port,
+    "smtp_user": "noreply@example.com",
+    "smtp_password": "smtp_password",
+    "from_addr": "noreply@example.com",
+    "to_addrs": ["to_address@example.com"]
+  }
+}
